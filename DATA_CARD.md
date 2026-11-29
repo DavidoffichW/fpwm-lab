@@ -27,7 +27,7 @@ be used as prediction features because they reveal the constructed answer.
 ## Provenance and reproducibility
 
 Notebook 01 generates the data from seed `20261031`; later notebooks add graph,
-partition, and baseline artifacts. The source is independent clean-room work.
+partition, and baseline artifacts. The committed notebooks define the generation and evaluation procedures.
 No private data, operational geometry, model weights, or reference outputs are
 included.
 

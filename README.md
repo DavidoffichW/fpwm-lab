@@ -1,16 +1,13 @@
 # FPWM Lab
 
-> Fake field, real experiments.
-
 FPWM Lab is a notebook-first look at spatial and time-series baselines on a
 fictional pressure-like field. Everything here is synthetic: 24 invented sites, 36
 synthetic periods, normalized coordinates, and values expressed only in
 synthetic units.
 
-That gives the notebooks room to show their work. You can inspect the
-generator, change one assumption, check the graph, and follow the residuals
-without mistaking the result for a claim about a real field or a finished
-model.
+The notebooks expose the generator, assumptions, graph construction, and
+residuals for inspection. The results describe the synthetic experiment,
+not a real field or a validated operational model.
 
 ## Start here
 
@@ -25,7 +22,7 @@ The notebooks form one continuous investigation. Read them in order.
 Each notebook follows the same rhythm: inspect the data, make one change,
 check the result, visualize it, and explain what the evidence supports.
 
-## Questions worth poking at
+## Research questions
 
 1. Can a transparent synthetic generator produce spatial and temporal structure
    worth investigating?
